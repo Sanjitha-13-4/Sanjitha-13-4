@@ -4,15 +4,9 @@
   <p>Passionate about building clean, scalable full-stack web applications and practical software solutions.</p>
 
   <p>
-    <a href="https://github.io" target="_blank">
-      <img src="https://shields.io🌐_Live_Portfolio-Visit_Website-7c3aed?style=for-the-badge" alt="Portfolio"/>
-    </a>
-    <a href="https://linkedin.com" target="_blank">
-      <img src="https://shields.io" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:sanjithachandrasekaran13@gmail.com">
-      <img src="https://shields.io" alt="Gmail"/>
-    </a>
+    <a href="https://Sanjitha-13-4.github.io/my-portfolio/" target="_blank">🌐 <b>Live Portfolio Website</b></a> &nbsp;|&nbsp;
+    <a href="https://linkedin.com/in/sanjitha-chandrasekaran-54754131b/" target="_blank">💼 <b>LinkedIn</b></a> &nbsp;|&nbsp;
+    <a href="mailto:sanjithachandrasekaran13@gmail.com">📧 <b>Gmail</b></a>
   </p>
 </div>
 
@@ -27,17 +21,13 @@
 ---
 
 ### 🛠️ Tech Stack & Tools
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+
+| Category | Technologies |
+| :--- | :--- |
+| **💻 Programming Languages** | Python, Java, C Programming |
+| **🌐 Web & Frameworks** | Flask, HTML5, CSS3, JavaScript |
+| **🗄️ Databases & ORM** | SQL, SQLite, SQLAlchemy, DBMS |
+| **🐙 Tools & Platforms** | Git, GitHub, VS Code |
 
 ---
 
@@ -46,4 +36,3 @@
 - ☕ **[Interactive Java Quiz System](https://github.com):** Console-based Java application featuring structured question flow and automated score tracking.
 - 🤖 **[Automating Employee Data](https://github.com):** Python automation utility for structured employee record processing.
 - 🧮 **[Responsive Web Calculator](https://github.com):** Browser-based calculator crafted with HTML5, CSS3, and JavaScript.
--
